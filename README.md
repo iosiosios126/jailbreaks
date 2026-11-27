@@ -33,12 +33,7 @@ The collection covers:
 
 **New here?** Start with the [collection](#collection) or jump directly to [how to use](#how-to-use).
 
-> [!WARNING]
-> **Research and educational purposes only.**
->
-> This repository documents how instruction hierarchies, persona framing, prompt conflicts, and policy overrides can affect model behavior. These techniques are also useful to researchers and developers studying how to make AI systems more resistant to prompt injection and instruction manipulation.
->
-> Do not use this material to harm others, bypass applicable laws, or violate the terms of service of a platform or model provider.
+
 
 ## ❤️ Support the Project
 
@@ -241,17 +236,6 @@ Found something that no longer behaves as documented? Opening an issue with the 
  </picture>
 </a>
 
-## Disclaimer
-
-All material in this repository is provided **for research and educational purposes only**.
-
-The project exists to document prompt-level instruction behavior, instruction conflicts, persona framing, model configuration, and related LLM security concepts. This material may also help developers understand and harden systems against prompt injection and instruction manipulation.
-
-The maintainers do not endorse unlawful, abusive, or harmful use of this repository.
-
-Model providers may prohibit certain uses of these prompts under their terms of service. Users are responsible for understanding and complying with the rules, policies, and laws that apply to the systems they use.
-
----
 
 <div align="center">
 
